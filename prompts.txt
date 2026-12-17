@@ -1,0 +1,135 @@
+
+SAFFRON & STONE - AI CONTENT GENERATION PROMPTS
+
+PROJECT CATEGORY:
+Restaurant Menu & Information Portal
+
+
+1. BUSINESS BRAND IDENTITY PROMPT
+
+Create a unique and professional restaurant brand identity
+for a fictional restaurant located in Karachi, Pakistan.
+
+The restaurant should have a modern, minimal and elegant
+personality.
+
+Suggest:
+- Restaurant name
+- Brand identity
+- Brand personality
+- Target audience
+- Visual design direction
+- Brand tagline
+
+The restaurant should feel welcoming and sophisticated.
+
+
+2. WEBSITE CONTENT GENERATION PROMPT
+
+Generate professional website content for a restaurant
+named Saffron & Stone.
+
+Create content for the following sections:
+
+- Home page introduction
+- About the restaurant
+- Restaurant menu
+- Visit information
+- Contact and reservation section
+
+Use simple, engaging and professional English.
+
+
+3. MENU DESCRIPTION PROMPT
+
+Generate six creative restaurant menu items for a modern
+restaurant.
+
+Include:
+- Two small plates
+- Two main courses
+- Two desserts
+
+For every item, provide:
+- Food name
+- Short description
+- Sample price in Pakistani Rupees
+
+Keep the descriptions attractive and easy to understand.
+
+
+4. CONTACT INFORMATION PROMPT
+
+Generate sample contact information for a fictional
+restaurant located in Karachi, Pakistan.
+
+Include:
+- Restaurant location
+- Opening hours
+- Email address
+- Contact number
+
+Use placeholder information and do not present
+fictional details as verified business information.
+
+
+5. WEBSITE DESIGN PROMPT
+
+Act as a professional front-end web developer.
+
+Create a modern, minimal and professional restaurant
+website using HTML5 and CSS3.
+
+The website should include:
+- Navigation bar
+- Hero section
+- About section
+- Menu section
+- Restaurant information
+- Contact form
+- Footer
+
+Use warm neutral colours, olive green accents,
+professional typography and responsive layouts.
+
+
+6. JAVASCRIPT FUNCTIONALITY PROMPT
+
+Write beginner-friendly JavaScript for a restaurant
+website.
+
+Include:
+- Mobile navigation toggle
+- Interactive menu category filters
+- Contact form validation
+- DOM manipulation
+- Event listeners
+
+Use vanilla JavaScript and add comments to explain
+the functionality.
+
+
+7. README DOCUMENTATION PROMPT
+
+Create professional README documentation for a
+restaurant website developed using HTML, CSS
+and JavaScript.
+
+Include:
+- Project description
+- Technologies used
+- Features
+- File structure
+- Setup instructions
+- GitHub Pages deployment instructions
+- Live demo link placeholder
+
+
+NOTE:
+
+AI-generated content was used for the fictional restaurant
+identity, menu descriptions, website copy and development
+planning.
+
+All restaurant details and prices are sample content
+created for an academic project.

@@ -1,0 +1,409 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Saffron & Stone - A modern restaurant experience in Karachi.">
+    <title>Saffron & Stone | Restaurant</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Internal CSS -->
+    <style>
+        .menu-note {
+            text-align: center;
+            color: #77756f;
+            margin-bottom: 30px;
+        }
+
+        .form-status {
+            margin-top: 12px;
+            font-weight: 600;
+        }
+    </style>
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header class="site-header" id="top">
+        <div class="container nav-wrap">
+
+            <a href="#top" class="brand">
+                <span class="brand-mark">S&S</span>
+                <span class="brand-name">SAFFRON & STONE</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="main-nav" id="primaryNav">
+                <a href="#story">Our Story</a>
+                <a href="#menu">Menu</a>
+                <a href="#visit">Visit Us</a>
+                <a href="#contact" class="nav-cta">Book a Table</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="container hero-content">
+
+                <p class="eyebrow">GOOD FOOD. GOOD COMPANY.</p>
+
+                <h1>
+                    A little more<br>
+                    <em>delight</em> at the table.
+                </h1>
+
+                <p class="hero-copy">
+                    A relaxed neighbourhood table serving
+                    familiar favourites with a fresh point of view.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#menu" class="button button-light">
+                        Explore the Menu
+                    </a>
+
+                    <a href="#story" class="text-link">
+                        Discover Our Story ↗
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="intro-section section-pad" id="story">
+
+            <div class="container intro-grid">
+
+                <div>
+                    <p class="eyebrow">A PLACE TO PAUSE</p>
+
+                    <h2>
+                        Simple ingredients.<br>
+                        <em>Memorable moments.</em>
+                    </h2>
+                </div>
+
+                <div class="intro-copy">
+                    <p>
+                        At Saffron & Stone, we believe the best meals
+                        are the ones that bring people together.
+                        Our kitchen takes inspiration from fresh
+                        ingredients, comforting flavours and the joy
+                        of sharing something delicious.
+                    </p>
+
+                    <p>
+                        Come as you are, settle in, and let us
+                        take care of the rest.
+                    </p>
+
+                    <a href="#visit" class="text-link">
+                        Plan Your Visit ↗
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MENU SECTION -->
+        <section class="menu-section section-pad" id="menu">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">MADE WITH CARE</p>
+                    <h2>From Our <em>Menu</em></h2>
+
+                    <p class="menu-note">
+                        Explore our selection of restaurant favourites.
+                        All prices are illustrative sample prices.
+                    </p>
+                </div>
+
+                <!-- MENU FILTER BUTTONS -->
+                <div class="menu-filters">
+                    <button class="filter-button active"
+                        data-filter="all">All</button>
+
+                    <button class="filter-button"
+                        data-filter="small-plates">Small Plates</button>
+
+                    <button class="filter-button"
+                        data-filter="mains">Main Courses</button>
+
+                    <button class="filter-button"
+                        data-filter="desserts">Desserts</button>
+                </div>
+
+                <!-- MENU ITEMS -->
+                <div class="menu-grid" id="menuGrid">
+
+                    <article class="menu-card" data-category="small-plates">
+                        <div class="dish-art art-one">01</div>
+                        <div class="dish-info">
+                            <div>
+                                <h3>Charred Corn Ribs</h3>
+                                <p>Smoky corn, lime crema and chilli dust.</p>
+                            </div>
+                            <strong>Rs. 650</strong>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="small-plates">
+                        <div class="dish-art art-two">02</div>
+                        <div class="dish-info">
+                            <div>
+                                <h3>Garden Halloumi</h3>
+                                <p>Grilled cheese, fresh greens and herbs.</p>
+                            </div>
+                            <strong>Rs. 890</strong>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="mains">
+                        <div class="dish-art art-three">03</div>
+                        <div class="dish-info">
+                            <div>
+                                <h3>Stone-Baked Chicken</h3>
+                                <p>Herb chicken with roasted vegetables.</p>
+                            </div>
+                            <strong>Rs. 1,450</strong>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="mains">
+                        <div class="dish-art art-four">04</div>
+                        <div class="dish-info">
+                            <div>
+                                <h3>Golden Saffron Rice</h3>
+                                <p>Fragrant rice, toasted nuts and yoghurt.</p>
+                            </div>
+                            <strong>Rs. 1,150</strong>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="desserts">
+                        <div class="dish-art art-five">05</div>
+                        <div class="dish-info">
+                            <div>
+                                <h3>Warm Date Pudding</h3>
+                                <p>Sticky dates, vanilla cream and caramel.</p>
+                            </div>
+                            <strong>Rs. 720</strong>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="desserts">
+                        <div class="dish-art art-six">06</div>
+                        <div class="dish-info">
+                            <div>
+                                <h3>Dark Chocolate Tart</h3>
+                                <p>Silky chocolate with a crisp pastry base.</p>
+                            </div>
+                            <strong>Rs. 850</strong>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="menu-footnote">
+                    Please ask our team about allergens and daily specials.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- VISIT INFORMATION SECTION -->
+        <section class="visit-section section-pad" id="visit">
+
+            <div class="container visit-grid">
+
+                <div class="visit-copy">
+                    <p class="eyebrow">YOUR TABLE IS WAITING</p>
+
+                    <h2>
+                        Make room for<br>
+                        <em>something good.</em>
+                    </h2>
+
+                    <p>
+                        Whether it is a slow lunch, a catch-up over
+                        coffee or dinner with your favourite people,
+                        we would love to welcome you.
+                    </p>
+
+                    <a href="#contact" class="button button-light">
+                        Plan Your Visit
+                    </a>
+                </div>
+
+                <div class="visit-details">
+
+                    <div>
+                        <span class="detail-label">FIND US</span>
+                        <p>
+                            Clifton, Karachi, Pakistan<br>
+                            <small>Demonstration location</small>
+                        </p>
+                    </div>
+
+                    <div>
+                        <span class="detail-label">OPENING HOURS</span>
+                        <p>
+                            Monday – Sunday<br>
+                            12:00 PM – 11:00 PM
+                        </p>
+                    </div>
+
+                    <div>
+                        <span class="detail-label">CONTACT</span>
+                        <p>
+                            hello@saffronstone.example<br>
+                            +92 300 000 0000
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT AND RESERVATION SECTION -->
+        <section class="contact-section section-pad" id="contact">
+
+            <div class="container contact-grid">
+
+                <div>
+                    <p class="eyebrow">LET'S MAKE A PLAN</p>
+
+                    <h2>
+                        Save a seat<br>
+                        <em>at our table.</em>
+                    </h2>
+
+                    <p class="contact-intro">
+                        Send us a reservation request.
+                        Complete the form and we will display
+                        a confirmation message.
+                    </p>
+
+                    <p class="contact-aside">
+                        Please include your preferred date
+                        and the number of guests.
+                    </p>
+                </div>
+
+                <form class="contact-form" id="reservationForm" novalidate>
+
+                    <div class="form-row">
+                        <label for="fullName">Your Name</label>
+                        <input type="text" id="fullName"
+                            placeholder="Enter your name" required>
+
+                        <small class="error-message" id="nameError"></small>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email"
+                            placeholder="you@example.com" required>
+
+                        <small class="error-message" id="emailError"></small>
+                    </div>
+
+                    <div class="form-row form-row-split">
+
+                        <div>
+                            <label for="guests">Number of Guests</label>
+                            <select id="guests" required>
+                                <option value="">Select guests</option>
+                                <option>1</option>
+                                <option>2</option>
+                                <option>3</option>
+                                <option>4</option>
+                                <option>5</option>
+                                <option>6</option>
+                                <option>7+</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="date">Preferred Date</label>
+                            <input type="date" id="date" required>
+                        </div>
+
+                    </div>
+
+                    <div class="form-row">
+                        <label for="message">
+                            Additional Message (Optional)
+                        </label>
+
+                        <textarea id="message" rows="3"
+                            placeholder="Any special requests?"></textarea>
+                    </div>
+
+                    <button type="submit" class="button button-dark">
+                        Send Reservation Request ↗
+                    </button>
+
+                    <p class="form-status" id="formStatus"
+                        role="status" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-top">
+
+            <a href="#top" class="brand footer-brand">
+                <span class="brand-mark">S&S</span>
+                <span class="brand-name">SAFFRON & STONE</span>
+            </a>
+
+            <p>Good food is better together.</p>
+
+            <!-- Inline CSS demonstration -->
+            <a href="#top" class="back-top"
+                style="border-bottom: 1px solid white; padding-bottom: 4px;">
+                Back to Top ↑
+            </a>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <span>© 2026 Saffron & Stone. Student Project.</span>
+            <span>Designed with care in Karachi.</span>
+        </div>
+
+    </footer>
+
+</body>
+</html>
